@@ -88,7 +88,7 @@ Your gear decides how you survive each season. Everything is configurable in `ef
 ## 📖 The SixSeason Almanac
 
 <div align="center">
-<img src="(https://cdn.modrinth.com/data/cached_images/77cc46021df453d60408b74331da22ca6570b57c.png" alt="Season Almanac GUI" width="800">
+<img src="https://cdn.modrinth.com/data/cached_images/77cc46021df453d60408b74331da22ca6570b57c.png" alt="Season Almanac GUI" width="800">
 </div>
 
 An interactive 45-slot GUI showing the six-season wheel, effects, events and tips.
@@ -122,7 +122,7 @@ Random seasonal storms and community festivals for Autumn, Winter and Spring, al
 ## ⌨️ Commands and Permissions
 
 <div align="center">
-<img src="(https://cdn.modrinth.com/data/cached_images/d280fa8e69cd3c9e5e968537bd375d66841dcc96.png" alt="Commands and compatibility" width="800">
+<img src="https://cdn.modrinth.com/data/cached_images/d280fa8e69cd3c9e5e968537bd375d66841dcc96.png" alt="Commands and compatibility" width="800">
 </div>
 
 | Command | Description | Permission |
@@ -178,7 +178,7 @@ Random seasonal storms and community festivals for Autumn, Winter and Spring, al
 
 <div align="center">
 
-**[Source]((https://github.com/XpiderMon/Six-Seasons))** &nbsp;•&nbsp; **[Issues](https://github.com/XpiderMon/Six-Seasons)** &nbsp;•&nbsp; **[Wiki](https://github.com/XpiderMon/Six-Seasons)** &nbsp;•&nbsp; **[Discord](https://discord.gg/Xg6bXfJZMW)**
+**[Source](ADD_LINK)** &nbsp;•&nbsp; **[Issues](ADD_LINK)** &nbsp;•&nbsp; **[Wiki](ADD_LINK)** &nbsp;•&nbsp; **[Discord](ADD_LINK)**
 
 *Enjoy all six seasons.*
 
